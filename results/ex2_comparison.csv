@@ -1,0 +1,12 @@
+,MLP,CNN
+Trainable parameters,"1,707,274","60,362"
+Selected epoch,7,8
+Train accuracy (%),69.64,82.30
+Validation accuracy (%),52.94,70.90
+Test accuracy (%),53.17,70.95
+Train-test gap (points),16.47,11.35
+Train loss,0.869,0.530
+Validation loss,1.424,0.849
+Test loss,1.415,0.869
+Final-epoch test accuracy (%),51.24,69.31
+Training seconds per epoch,0.7,1.8

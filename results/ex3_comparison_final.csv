@@ -1,0 +1,5 @@
+,Epoch used,Train acc (%),Val acc (%),Test acc (%),Train - test gap (points),Test acc change vs baseline,Train loss,Test loss
+Baseline,30,94.991,69.62,69.31,25.681,0.0,0.15,1.538
+Dropout,30,86.26,76.5,75.24,11.02,5.93,0.431,0.713
+Augmentation,30,78.893,76.74,75.71,3.183,6.4,0.627,0.742
+Combined,30,74.838,73.4,71.96,2.878,2.65,0.729,0.799
